@@ -3,6 +3,18 @@
 GET http://127.0.0.1:8000/
 Accept: application/json
 
+{
+       "airport_departure": "SVO",
+       "airport_arrival": "LED",
+       "aircraft_type": "320",
+       "cabin_code": "Y",
+       "month": 12,
+       "day_of_week": 1,
+       "current_departure_hour": 14,
+       "arrival_hour": 16,
+       "flight_duration": 2.5,
+       "cabin_capacity": 180
+     }
 ###
 
 GET http://127.0.0.1:8000/hello/User
